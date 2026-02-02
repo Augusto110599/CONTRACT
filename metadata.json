@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Contratos e Frotas",
+  "description": "Aplicativo para acompanhamento de validade de contratos empresariais e vistorias de veículos vinculados, com alertas de vencimento e gestão de condutores.",
+  "requestFramePermissions": []
+}
